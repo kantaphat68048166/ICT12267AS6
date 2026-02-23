@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kantaphat</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark"> <nav class="sticky-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="MUFC" class="nav-logo-img">
+                KANTAPHAT
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">หน้าแรก</a></li>
+                <li><a href="#history">ตำนาน</a></li>
+                <li><a href="#players">นักเตะ</a></li>
+                <li><a href="#contact">ติดต่อเรา</a></li>
+                <li><button id="themeToggle" class="theme-btn">🌓 สลับโหมด</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="showcase-area">
+        <div class="showcase-box">
+            <h1 class="animate-text">THE THEATRE OF DREAMS</h1>
+            <p class="animate-text delay-1">โรงละครแห่งความฝัน สโมสรที่ยิ่งใหญ่ที่สุดในเกาะอังกฤษ</p>
+            <a href="#history" class="btn-red animate-text delay-2">วิญญาณปีศาจแดง</a>
+        </div>
+    </header>
+
+    <section id="history" class="story-board">
+        <div class="story-container">
+            <h2>ตำนานที่ไม่มีวันตาย</h2>
+            <p>กว่าศตวรรษที่แมนเชสเตอร์ยูไนเต็ดได้สร้างประวัติศาสตร์บนหน้ากระดาษของวงการลูกหนังโลก จากยุคของเซอร์ แมตต์ บัสบี สู่เซอร์ อเล็กซ์ เฟอร์กูสัน เราคือสัญลักษณ์แห่งความไม่ยอมแพ้</p>
+        </div>
+    </section>
+
+    <section id="players" class="player-zone">
+        <h2 class="zone-title">ผู้สืบทอดหมายเลข 7</h2>
+        
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="ค้นหาชื่อนักเตะ (เช่น เบ็คแฮม)...">
+        </div>
+
+        <div class="card-container" id="cardContainer">
+            <article class="legend-card">
+                <img src="images/best.jpg" alt="George Best">
+                <div class="legend-info">
+                    <h3>จอร์จ เบสต์</h3>
+                    <p>อัจฉริยะลูกหนังผู้มีลีลาพริ้วไหวราวกับร่ายมนต์</p>
+                    <button class="action-btn" onclick="openModal('จอร์จ เบสต์', 'ปีกพ่อมดชาวไอร์แลนด์เหนือ ผู้เป็นไอคอนคนแรกของหมายเลข 7 พาแมนยูคว้าแชมป์ยุโรปปี 1968')">อ่านเรื่องราว</button>
+                </div>
+            </article>
+            <article class="legend-card">
+                <img src="images/cantona.jpg" alt="Eric Cantona">
+                <div class="legend-info">
+                    <h3>เอริค คันโตน่า</h3>
+                    <p>เดอะคิง ผู้เปลี่ยนหน้าประวัติศาสตร์ของสโมสร</p>
+                    <button class="action-btn" onclick="openModal('เอริค คันโตน่า', 'กษัตริย์เอริคผู้หยิ่งผยองและเปี่ยมไปด้วยมนต์ขลัง ผู้ปลุกปั้นทีมชุด Class of 92 ให้คว้าแชมป์มากมาย')">อ่านเรื่องราว</button>
+                </div>
+            </article>
+            <article class="legend-card">
+                <img src="images/beckham.jpg" alt="David Beckham">
+                <div class="legend-info">
+                    <h3>เดวิด เบ็คแฮม</h3>
+                    <p>เท้าขวาชั่งทอง และไอคอนระดับโลกของทีม</p>
+                    <button class="action-btn" onclick="openModal('เดวิด เบ็คแฮม', 'เจ้าของลูกเตะมุมและฟรีคิกที่แม่นยำที่สุดในโลก หนึ่งในคีย์แมนสำคัญชุดทริปเปิลแชมป์ปี 1999')">อ่านเรื่องราว</button>
+                </div>
+            </article>
+            <article class="legend-card">
+                <img src="images/ranaldo.jpg" alt="Cristiano Ronaldo">
+                <div class="legend-info">
+                    <h3>คริสเตียโน่ โรนัลโด้</h3>
+                    <p>สุดยอดนักเตะที่พัฒนาตัวเองจนเป็นที่หนึ่งของโลก</p>
+                    <button class="action-btn" onclick="openModal('คริสเตียโน่ โรนัลโด้', 'จากเด็กวัยรุ่นสับขาหลอก สู่นักเตะบัลลงดอร์ที่พาทีมกวาดแชมป์พรีเมียร์ลีกและ UCL ปี 2008')">อ่านเรื่องราว</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="gallery" class="memory-gallery">
+        <h2 class="zone-title">ภาพความทรงจำ</h2>
+        <div class="photo-grid">
+            <div class="pic-frame"><img src="images/gallery1.jpg" alt="Moment 1"></div>
+            <div class="pic-frame"><img src="images/gallery2.jpg" alt="Moment 2"></div>
+            <div class="pic-frame"><img src="images/gallery3.jpg" alt="Moment 3"></div>
+            <div class="pic-frame"><img src="images/gallery4.jpg" alt="Moment 4"></div>
+        </div>
+    </section>
+
+    <div id="playerModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle">ชื่อนักเตะ</h2>
+            <p id="modalDesc">รายละเอียด...</p>
+        </div>
+    </div>
+
+    <button id="magicScrollBtn" title="กลับขึ้นบน">^ ขึ้นบนสุด</button>
+
+    <footer class="site-footer">
+        <h2 class="footer-brand">จัดทำโดย</h2>
+        <p>68048166 Kantaphat Mailueang</p>
+        <p>จัดทำเพื่อส่งงาน Assignment 6 &copy; 2024</p>
+        <br>
+        <div class="social-group">
+            <a href="https://www.facebook.com/share/1Cgh8V7pQz/?mibextid=wwXIfr" target="_blank"><img src="images/fb-icon.png" alt="Facebook" class="social-icon"></a>
+            <a href="https://www.instagram.com/theqkxn?igsh=emEwYXlscGVrcWNx" target="_blank"><img src="images/ig-icon.png" alt="Instagram" class="social-icon"></a>
+            <a href="https://line.me/ti/p/fhL5luZeBe" target="_blank"><img src="images/line-icon.png" alt="Line" class="social-icon"></a>
+        </div>
+    </footer>
+
+    <script>
+        const themeBtn = document.getElementById('themeToggle');
+        themeBtn.addEventListener('click', () => {
+            let body = document.body;
+            if(body.getAttribute('data-theme') === 'dark') {
+                body.setAttribute('data-theme', 'light');
+            } else {
+                body.setAttribute('data-theme', 'dark');
+            }
+        });
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            let filter = this.value.toLowerCase();
+            let cards = document.querySelectorAll('.legend-card');
+            cards.forEach(card => {
+                let name = card.querySelector('h3').innerText.toLowerCase();
+                if (name.includes(filter)) {
+                    card.style.display = "";
+                } else {
+                    card.style.display = "none";
+                }
+            });
+        });
+        const modal = document.getElementById('playerModal');
+        function openModal(title, desc) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalDesc').innerText = desc;
+            modal.style.display = 'flex';
+        }
+        function closeModal() {
+            modal.style.display = 'none';
+        }
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+        const scrollBtn = document.getElementById("magicScrollBtn");
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 300) {
+                scrollBtn.classList.add("show");
+            } else {
+                scrollBtn.classList.remove("show");
+            }
+        });
+        scrollBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+</body>
+</html>
